@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Waste Segregation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>♻ Smart Waste Segregation</h1>
+  <p class="tagline">Dispose Right. Protect the Environment.</p>
+
+  <div class="card">
+    <label>Select Waste Type</label>
+    <select id="wasteType">
+      <option value="">--Select--</option>
+      <option value="plastic">Plastic</option>
+      <option value="food">Food Waste</option>
+      <option value="paper">Paper</option>
+      <option value="ewaste">E-Waste</option>
+    </select>
+
+    <label>Upload Image Proof</label>
+    <input type="file" id="wasteImage">
+
+    <button onclick="checkWaste()">Check Disposal Method</button>
+
+    <div id="result"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
